@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  background: #f5f7fb;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  align-items: center;
+}
+
+.auth-page .row {
+  width: 100%;
+}
+
+.mailbox-page {
+  min-height: 100vh;
+}
+
+.mail-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+}
+
+.mail-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  flex: 1;
+}
+
+.blue-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #0d6efd;
+}
+
+.editor-shell {
+  border: 1px solid #dce1ea;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.wysiwyg-wrapper {
+  min-height: 220px;
+}
+
+.wysiwyg-editor {
+  min-height: 170px;
+  padding: 0 0.75rem;
+}
